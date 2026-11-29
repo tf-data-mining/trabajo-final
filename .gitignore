@@ -1,2 +1,5 @@
 data/processed
 venv/
+pytest_cache/
+results/
+__pycache__
