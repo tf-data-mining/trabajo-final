@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+mlxtend
+matplotlib
+seaborn
+pytest
+pathlib
